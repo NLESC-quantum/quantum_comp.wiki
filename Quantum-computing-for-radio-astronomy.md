@@ -11,3 +11,4 @@ Simple proofs of concept
 
 Related work
 
+[Meeting notes](https://github.com/NLESC-quantum/quantum_comp/wiki/Meeting-notes)
