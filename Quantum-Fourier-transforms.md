@@ -1,5 +1,3 @@
-# Quantum Fourier Transforms
-
 One of the most often implemented quantum algorithms is a Quantum Fourier Transform. Many key quantum applications rely on such QFTs. However, for radio astronomy the QFT has significant drawbacks.
 
 1. Building an accurate QFT is difficult. A key algorithm like Shor's has proven that an approximate QFT is sufficiently accurate for that purpose. It is not clear that the same can be said for radio astronomy..
