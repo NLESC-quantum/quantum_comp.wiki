@@ -2,6 +2,6 @@
 |----------------|:------------------------:|--------------------------------------------:|
 |                |                          | 500 hours                                   | 
 | 28-03-2022     | 4 x 30 hours = 120 hours | 420 hours                                   |    
-| xx-04-2022     | 4 x 30 hours = 120 hours | (260 hours)                                 |     
-| xx-05-2022     | 4 x 30 hours = 120 hours | (140 hours)                                 |     
-| xx-06-2022     | 4 x 30 hours = 120 hours | ( 20 hours)                                 |     
+| xx-04-2022     | 4 x 30 hours = 120 hours | (300 hours)                                 |     
+| xx-05-2022     | 4 x 30 hours = 120 hours | (180 hours)                                 |     
+| xx-06-2022     | 4 x 30 hours = 120 hours | ( 60 hours)                                 |     
